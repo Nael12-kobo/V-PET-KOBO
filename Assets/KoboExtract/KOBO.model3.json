@@ -1,0 +1,93 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "KOBO.moc3",
+		"Textures": [
+			"KOBO.4096/texture_00.png"
+		],
+		"Physics": "KOBO.physics3.json",
+		"DisplayInfo": "KOBO.cdi3.json",
+		"Motions": {
+			"Idle": [
+				{
+					"File": "motions/01.motion3.json"
+				},
+				{
+					"File": "motions/02.motion3.json"
+				},
+				{
+					"File": "motions/03.motion3.json"
+				},
+				{
+					"File": "motions/04.motion3.json"
+				},
+				{
+					"File": "motions/05.motion3.json"
+				}
+			],
+			"Tap_Head": [
+				{
+					"File": "motions/Shy.motion3.json"
+				},
+				{
+					"File": "motions/shy02.motion3.json"
+				},
+				{
+					"File": "motions/surprise.motion3.json"
+				}
+			],
+			"Tap_Body1": [
+				{
+					"File": "motions/angry.motion3.json"
+				},
+				{
+					"File": "motions/o.motion3.json"
+				}
+			],
+			"Tap_Body": [
+				{
+					"File": "motions/w.motion3.json"
+				},
+				{
+					"File": "motions/UWU.motion3.json",
+					"Sound": "sound/UWU.mp3"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeROpen",
+				"ParamEyeLOpen"
+			]
+		}
+	],
+	"HitAreas": [
+		{
+			"Id": "HitArea",
+			"Name": "Head"
+		},
+		{
+			"Id": "HitArea2",
+			"Name": "Body"
+		},
+		{
+			"Id": "HitArea3",
+			"Name": "Body1"
+		},
+		{
+			"Id": "HitArea5",
+			"Name": ""
+		}
+	]
+}

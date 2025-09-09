@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Live2D.Cubism", "Live2D.Cubism.csproj", "{1B308E5B-10B6-8EA3-BC59-825528AA20DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{4D91868F-BE5D-0784-55A9-D2D32A9F7790}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Live2D.Cubism.Editor", "Live2D.Cubism.Editor.csproj", "{5841A049-F450-133F-C5E3-1E1D3C65EAC2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B308E5B-10B6-8EA3-BC59-825528AA20DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B308E5B-10B6-8EA3-BC59-825528AA20DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B308E5B-10B6-8EA3-BC59-825528AA20DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B308E5B-10B6-8EA3-BC59-825528AA20DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D91868F-BE5D-0784-55A9-D2D32A9F7790}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D91868F-BE5D-0784-55A9-D2D32A9F7790}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D91868F-BE5D-0784-55A9-D2D32A9F7790}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D91868F-BE5D-0784-55A9-D2D32A9F7790}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5841A049-F450-133F-C5E3-1E1D3C65EAC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5841A049-F450-133F-C5E3-1E1D3C65EAC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5841A049-F450-133F-C5E3-1E1D3C65EAC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5841A049-F450-133F-C5E3-1E1D3C65EAC2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

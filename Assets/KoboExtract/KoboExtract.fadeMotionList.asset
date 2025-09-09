@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403ae2dd693bb1d4b924f6b8d206b053, type: 3}
+  m_Name: KoboExtract.fadeMotionList
+  m_EditorClassIdentifier: Live2D.Cubism::Live2D.Cubism.Framework.MotionFade.CubismFadeMotionList
+  MotionInstanceIds: 1a1fffff5400ffff2000ffffb8fffeff9efffeffd2fffeff3a00ffff84fffeffecfffeff8800ffff6e00ffff0600ffff
+  CubismFadeMotionObjects:
+  - {fileID: 11400000, guid: 0c2621bfbd2dff643ad74301069a1123, type: 2}
+  - {fileID: 11400000, guid: a73719fc36fa65545a4aec62359e480f, type: 2}
+  - {fileID: 11400000, guid: f3ddb7f35e6c824459f9cb9211ee78f3, type: 2}
+  - {fileID: 11400000, guid: e29c68e2c8a90574fb1577b7a1aac8dd, type: 2}
+  - {fileID: 11400000, guid: d25d8a104c0526a459de2e0e10a04f11, type: 2}
+  - {fileID: 11400000, guid: 926ef32b98ce3bd4b9a90dffce79c4f7, type: 2}
+  - {fileID: 11400000, guid: 25795b7166d804549ae43011fdb9162f, type: 2}
+  - {fileID: 11400000, guid: dd9a74bd41fbe5041a3233a2196a1407, type: 2}
+  - {fileID: 11400000, guid: caf5370bd5978494bb2af10627029f92, type: 2}
+  - {fileID: 11400000, guid: 092805231c1bef046aae200384e74e1a, type: 2}
+  - {fileID: 11400000, guid: b37ef4837cce4314289935cd0afaa31b, type: 2}
+  - {fileID: 11400000, guid: 75ac183db5f27b94aae3c3715f764841, type: 2}
+  - {fileID: 11400000, guid: 75ac183db5f27b94aae3c3715f764841, type: 2}
